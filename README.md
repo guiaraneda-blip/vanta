@@ -27,15 +27,23 @@ Built by a cybersecurity student, for cybersecurity students.
 
 ---
 
-## Core Features (Roadmap)
+## Roadmap
 
-- [ ] Debian base, XFCE desktop
-- [ ] SPECTR integrated natively
-- [ ] Guided pentesting workflow
-- [ ] Minimal, dark branding
-- [ ] Spanish + English support
-- [ ] Custom boot screen
-- [ ] Curated tool selection
+What the code in this repo already does:
+
+- [x] Tool installer for Debian/Ubuntu: base system, Go and Python tools, Nuclei templates, wordlists, post-exploitation and tunneling tools, Mullvad VPN — `scripts/install.sh`
+- [x] SPECTR installed globally as the `spectr` command — `scripts/install.sh`
+- [x] Recon pipeline `vanta-recon <IP|domain>`: masscan → nmap → SPECTR → subdomains and live hosts (domains only) → nuclei → ffuf — `scripts/vanta-recon.sh`
+- [x] Consolidated Markdown report from a recon output folder — `scripts/generate_report.sh`
+- [x] Terminal menu with a legal notice at start: SPECTR, recon, exploitation and post-exploitation tools, reports, Anonymity Mode (Tor, MAC randomization, UFW), encrypted report backups (GPG) and Timeshift snapshot listing — `scripts/boot_demo.py`
+- [x] Branding: color palette and boot screen design — `branding/`
+- [x] Documentation in Spanish and English — `docs/`
+
+Not built yet:
+
+- [ ] Bootable ISO (Debian + XFCE)
+- [ ] Branding applied to GRUB, login screen and wallpaper
+- [ ] Default hardening described in `config/README.md` (no config files yet)
 
 ---
 
@@ -53,7 +61,7 @@ bash scripts/spectr_demo.sh
 
 ## Status
 
-> Early development. Building the foundation.
+> Early development. Today Vanta is a set of scripts for Debian-based systems (developed on Kali under WSL); the bootable ISO is not built yet.
 
 ---
 

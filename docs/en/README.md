@@ -23,44 +23,28 @@ Unlike other distros that overwhelm users with hundreds of tools, Vanta focuses 
 
 > Coming soon — ISO under development.
 
-Vanta OS will be di
-cat > tools/README.md << 'EOF'
-# Vanta OS — Tools
-
-Vanta incluye una selección curada de herramientas esenciales para pentesting.
-Cada tool tiene un propósito claro dentro del workflow.
-
----
-
-## Reconocimiento
-| Tool | Propósito |
-|---|---|
-| nmap | Escaneo de puertos y detección de servicios |
-| masscan | Escaneo rápido de puertos a gran escala |
-| whois | Información de dominios |
-| dig | Consultas DNS |
-| theHarvester | OSINT — emails, subdominios, IPs |
-
-## Análisis y explotación
-| Tool | Propósito |
-|---|---|
-| searchsploit | Búsqueda de exploits en Exploit-DB |
-| metasploit | Framework de explotación |
-| burpsuite | Análisis de tráfico web |
-| sqlmap | Detección de SQL injection |
-
-## Post-explotación
-| Tool | Propósito |
-|---|---|
-| netcat | Conexiones y shells reversas |
-| john | Cracking de contraseñas |
-| hashcat | Cracking de hashes por GPU |
-
-## Core — SPECTR
-| Tool | Propósito |
-|---|---|
-| spectr | Pipeline completo: recon → CVEs → exploits → reporte |
+Vanta OS will be distributed as a bootable ISO image, compatible with:
+- Installation on physical hardware
+- Dual boot with Windows 10/11
+- Virtual machine (VirtualBox, VMware)
+- Live USB boot
 
 ---
 
-> Esta lista es parte del roadmap. Las tools se integran progresivamente.
+## SPECTR — Core engine
+
+SPECTR is the core tool of Vanta OS. Available globally from the terminal:
+
+    spectr scan.txt --lang en --report
+    spectr scan.txt --masscan --lang en
+
+More info: [github.com/guiaraneda-blip/spectr](https://github.com/guiaraneda-blip/spectr)
+
+---
+
+## Philosophy
+
+- **Workflow first** — every tool has a clear purpose
+- **Bilingual** — native Spanish and English
+- **Minimalist** — no noise, no bloat
+- **For students** — built by one, for everyone

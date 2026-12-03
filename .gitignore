@@ -4,3 +4,5 @@ build/
 *.log
 *.tmp
 .DS_Store
+# archivo de reanudación de masscan (contiene rangos de red del escaneo)
+paused.conf
